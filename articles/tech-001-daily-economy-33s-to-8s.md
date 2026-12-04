@@ -3,7 +3,7 @@ title: "C# の経済シミュレーションで、1 日分の計算を 33 秒か
 emoji: "🎮"
 type: "tech"
 topics: ["csharp", "dotnet", "performance"]
-published: false
+published: true
 ---
 
 > この記事は [Happa 技術ブログ](https://www.happa.bz/article.php?story=tech-001-daily-economy-33s-to-8s_ja) に掲載した記事を、手順とコードを中心に再構成したものです。
