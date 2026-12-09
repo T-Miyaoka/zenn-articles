@@ -3,7 +3,7 @@ title: "C# のゲームで、状態全体の複製をやめて 1 日の計算を
 emoji: "🎮"
 type: "tech"
 topics: ["csharp", "dotnet", "performance"]
-published: false
+published: true
 ---
 
 > この記事は [Happa 技術ブログ](https://www.happa.bz/article.php?story=tech-003-whole-state-clone_ja) に掲載した記事を、手順とコードを中心に再構成したものです。
