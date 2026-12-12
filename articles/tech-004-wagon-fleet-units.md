@@ -3,7 +3,7 @@ title: "C# のゲームで、荷馬車が 23 万台に増えて 1 日の計算�
 emoji: "🎮"
 type: "tech"
 topics: ["csharp", "dotnet", "performance"]
-published: false
+published: true
 ---
 
 # C# のゲームで、荷馬車が 23 万台に増えて 1 日の計算が 52 秒になった話
