@@ -3,7 +3,7 @@ title: "DEVELOPMENT PLAN #193 — 生成した地図に国を置く：首都の�
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 ## 地図を保存できても遊べない理由
