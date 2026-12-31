@@ -3,7 +3,7 @@ title: "DEVELOPMENT SNAPSHOT #194 — 構想 #191 が形に：陳情に答え、
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 ## 日次集計から陳情まで
