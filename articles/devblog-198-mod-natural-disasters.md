@@ -3,7 +3,7 @@ title: "DEVELOPMENT SNAPSHOT #198 — Modで自然災害を作り変える：頻
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 「秋に世界のどこかで平均1回、港やドックを襲う嵐」を作りたいとき、各地域に同じ発生確率を設定すると、地図を細かく分けるほど嵐が増えてしまいます。Ashwind Chronicle のMod編集では、頻度を数える範囲を選べるようにしました。
