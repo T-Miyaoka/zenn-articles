@@ -3,7 +3,7 @@ title: "DEVELOPMENT PLAN #197 — 届かない原料を見分ける：鉄の無�
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 試験用の世界で、ある民営工房が30日間毎日鉄を注文し、受け取れた量はゼロでした。工具も家具も作れません。その国には平地と森林しかなく、鉱山を置ける丘がありませんでした。
