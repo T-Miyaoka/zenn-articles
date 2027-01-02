@@ -3,7 +3,7 @@ title: "DEVELOPMENT PLAN #195 — 国ごとに得意な業種を：工廠の国�
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 国家分析にGDP順位を加えました。ところが、総額だけでは、工廠と牧場のどちらに投資するとその国の強みを生かせるかが分かりません。
