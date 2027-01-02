@@ -3,7 +3,7 @@ title: "DEVELOPMENT SNAPSHOT #196 — Modのイベントを流れ図に：線を
 emoji: "🎮"
 type: "idea"
 topics: ["gamedev", "csharp"]
-published: false
+published: true
 ---
 
 Mod編集画面で、シナリオイベントを左から右へ並べた流れ図を実装しました。選択の結果と、イベントが始まるための条件は、似ていても意味が異なります。
